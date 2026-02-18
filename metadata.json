@@ -1,0 +1,5 @@
+{
+  "name": "Media Manager",
+  "description": "A robust media selection and upload modal using React, Tailwind, and simulated backend integration.",
+  "requestFramePermissions": []
+}
